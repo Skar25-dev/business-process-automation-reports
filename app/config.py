@@ -11,7 +11,7 @@ class Settings(BaseSettings):
 
     MAIL_PASSWORD: str = ""
 
-    app_name: str = "BPA Reports System"
+    app_name: str = "BPAR System"
     company_name: str = "Daniel Sánchez"
     db_type: str = "sqlite" # este valor puede ser 'sqlite' o 'postgresql'
     contact_email: str = "alusan9143@ieselcaminas.org"
